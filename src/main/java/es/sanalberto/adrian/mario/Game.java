@@ -26,7 +26,7 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
 
-public class Mario implements ContactListener {
+public class Game implements ContactListener {
 
     public static final int W = 960;
     public static final int H = 540;
